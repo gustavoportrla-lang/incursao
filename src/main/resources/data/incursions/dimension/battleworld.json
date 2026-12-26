@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:overworld",
+  "generator": {
+    "type": "incursions:battleworld",
+    "biome_source": {
+      "type": "incursions:territories",
+      "biomes": [
+        "minecraft:forest",
+        "minecraft:plains",
+        "minecraft:grove",
+        "minecraft:ocean",
+        "minecraft:badlands",
+        "minecraft:stony_peaks",
+        "minecraft:mushroom_fields",
+        "minecraft:desert",
+        "minecraft:dark_forest",
+        "minecraft:ice_spikes",
+        "minecraft:jungle",
+        "minecraft:plains"
+      ]
+    }
+  }
+}
